@@ -15,4 +15,4 @@ RoxygenNote: 8.0.0
 Depends: 
     R (>= 2.10)
 Imports: dplyr, ggplot2, tidyr, stats, ggpubr, gtools, stringr, DescTools, tidyverse
-
+LazyData: true
