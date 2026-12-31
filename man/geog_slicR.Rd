@@ -18,7 +18,7 @@ geog_slicR(simp_df, complex_df, pct_low = 0.75, pct_high = 1)
 \value{
 A data frame subsetted to the ZIP codes of interest
 }
-}
+
 \description{
 This function takes the outputs of the spatial_percentilR function and pulls the ZIP codes within a certain range
 of percentile scores for comparison

@@ -15,7 +15,7 @@ diff_surv_wo, diff_surv_uwo.}
 A vector with the weighted and unweighted spatial convergence scores of the survey data. The first
 value is derived from the weighted data, and the second from the unweighted. Also an input in the gini ploters
 }
-}
+
 \description{
 This function takes the output of the spatial_percentilR function (the non-simplified/unrounded merged data)
 and creates a 0 - 1 score on how well the data converges with the expected population. 1 is the best,

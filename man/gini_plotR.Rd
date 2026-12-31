@@ -18,7 +18,7 @@ convergence scores.}
 A vector with the weighted and unweighted spatial convergence scores of the survey data. The first
 value is derived from the weighted data, and the second from the unweighted. Also an input in the gini ploters
 }
-}
+
 \description{
 This function takes the output of the spatial_percentilR function (the non-simplified/unrounded merged data)
 and AUC spatial score and produces a directional plot of the deviation between the true distribution

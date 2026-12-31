@@ -44,7 +44,7 @@ merged data frame of survey data onto the database (census_merge2) and the non-s
 (census_merge1). These in turn will be used to feed into the functions of auc_spatial, gini_plotR, geog_slicR,
 etc.
 }
-}
+
 \description{
 This function merges survey data with the appropriately named ZIP code and state onto master ZIP code data by
 state with elections returns data (from the Redistricting Data Hub) for the years 2020 and 2024.
