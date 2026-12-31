@@ -9,7 +9,6 @@
 #' diff_surv_wo, diff_surv_uwo. 
 #' @return A vector with the weighted and unweighted spatial convergence scores of the survey data. The first 
 #' value is derived from the weighted data, and the second from the unweighted. Also an input in the gini ploters 
-#' }
 #' 
 #' @export
 #' @examples 
