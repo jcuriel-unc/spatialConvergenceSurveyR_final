@@ -13,6 +13,15 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
 Depends: 
-    R (>= 3.5)
+    R (>= 3.5),
+    dplyr,
+    ggplot2,
+    tidyr,
+    stats,
+    ggpubr, 
+    gtools, 
+    stringr, 
+    DescTools, 
+    tidyverse
 Imports: dplyr, ggplot2, tidyr, stats, ggpubr, gtools, stringr, DescTools, tidyverse
 LazyData: true
