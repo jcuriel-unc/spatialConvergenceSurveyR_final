@@ -77,7 +77,7 @@ spatial_percentilR <- function(dfM = dfM, state_field ="", weight_field = "pswei
   ### now let's collapse the dm by weight ; do period followed by double brackets to call the field of interest
   dfM_sub_col <- dfM_sub %>% 
     group_by(inputzip) %>% 
-    dplyr::summarise(survey_pop = sum(psweight, na.rm=T), raw_pop=sum(raw_n))
+    summarise(survey_pop = sum(psweight, na.rm=T), raw_pop=sum(raw_n))
   # as of right here, get the weighted pop by zip codes PRESENT, and the raw number present. This in turn 
   # will be merged onto the census data. 
   
