@@ -1,0 +1,15 @@
+Package: spatialConvergenceSurveyR
+Title: A package to measure and present the spatial convergence of populations within the United States
+Version: 0.0.0.9000
+Authors@R: 
+    person("John", "Curiel", "jcuriel.unc@gmail.com", role = c("aut", "cre"),
+    comment = c(ORCID = "0000-0002-4399-8582"))
+Description: This package takes survey data at the ZIP code level from GeoCorr and the Redistricting Data Hub (RDH) and identifies the degree to which survey data matches the expected distribution for a given state. Outputted scores follow a 0 - 1 scoring, where a score of 1 equates to perfect spatial convergence, and a score of 0 equals complete divergence. Can do so for the populations of 2020, including general census population, presidential turnout, Democratic vote, and Republican vote. 
+License: `use_mit_license()`
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Depends: 
+    R (>= 2.10)
+Imports: dplyr, ggplot2, tidyr, stats, ggpubr, gtools, stringr, DescTools, tidyverse
+
